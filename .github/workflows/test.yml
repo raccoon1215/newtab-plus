@@ -15,4 +15,5 @@ jobs:
         run: |
           node tests/logic.test.cjs
           node tests/enhanced.test.cjs
+          node tests/ai-layout.test.cjs
           node tests/upgrade.test.cjs
