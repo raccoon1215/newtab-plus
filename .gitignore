@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.pem
+*.crx
+*.zip
+.env
+.env.*
+node_modules/
+dist/
+raccoon-backup-*.json
+newtab-plus-backup-*.json

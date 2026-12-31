@@ -1,0 +1,24 @@
+/* The real Google site is visible outside our clipped regions. */
+html,body.enhanced{background:transparent!important;overflow:hidden;height:100%;min-height:0}
+html{color-scheme:light;--grid-top:360px;--grid-left:190px;--grid-width:600px;--grid-height:230px;--sidebar-height:calc(100vh - 64px)}
+html[data-theme="light"]{color-scheme:light;--bg:#fff;--text:#202124;--muted:#6b7280;--soft:#eaf0f8;--hover:#f2f4f7;--active:#e7effd;--blue:#1a73e8;--line:#e5e7eb;--shadow:0 2px 10px #20212420}
+html[data-theme="dark"]{color-scheme:dark;--bg:#202124;--text:#e8eaed;--muted:#bdc1c6;--soft:#303134;--hover:#3c4043;--active:#344b69;--blue:#8ab4f8;--line:#45474b;--shadow:0 2px 12px #0005}
+.enhanced .sidebar{height:var(--sidebar-height);bottom:auto;background:transparent;border-right:1px solid var(--line);padding-top:25px}
+.enhanced .main{position:fixed;top:var(--grid-top);left:var(--grid-left);width:var(--grid-width);height:var(--grid-height);min-height:0;margin:0;padding:0;overflow:auto;scrollbar-width:thin}
+.enhanced .shortcuts{margin:0 auto;padding:4px 0 10px}
+.enhanced .shortcut-grid{gap:8px 5px}
+.enhanced .circle{width:48px;height:48px}
+.enhanced .tile{width:106px;min-height:100px}
+.enhanced .tile-link,.enhanced .tile-add{gap:10px}
+html[data-theme="dark"] .page-row.active{color:#c2d7ff}
+html[data-theme="dark"] .page-number{color:#bdc1c6;background:#303134}
+html[data-theme="dark"] .active .page-number{color:#c2d7ff;background:#465b7c}
+html[data-theme="dark"] .tile-add .circle,html[data-theme="dark"] .field{color:#d1d5db}
+html[data-theme="dark"] .field input,html[data-theme="dark"] .field select{border-color:#5f6368}
+html[data-theme="dark"] .primary{color:#202124}
+html[data-theme="light"] .page-row.active{color:#174ea6}
+html[data-theme="light"] .page-number{color:#64748b;background:#f0f2f5}
+html[data-theme="light"] .active .page-number{color:#174ea6;background:#d6e5fd}
+html[data-theme="light"] .primary{color:#fff}
+html[data-theme="light"] .tile-add .circle{color:#44536c}
+@media(max-width:730px){.enhanced .tile{width:80px;min-height:93px}.enhanced .circle{width:42px;height:42px}.enhanced .sidebar{padding-top:16px}}
