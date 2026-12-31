@@ -13,8 +13,8 @@
   addEventListener('message',e=>{
     if(e.source!==window.parent||e.origin!==parentOrigin||e.data?.type!=='raccoon-layout')return;
     const l=e.data.layout;
-    if(!l||!['sidebar','top','bottom','x','gridWidth'].every(k=>Number.isFinite(l[k])&&l[k]>=0&&l[k]<=100000))return;
-    for(const [k,v] of Object.entries({'--sidebar':l.sidebar,'--grid-top':l.top,'--grid-left':l.x,'--grid-width':l.gridWidth,'--grid-height':Math.max(0,l.bottom-l.top),'--sidebar-height':l.bottom}))root.style.setProperty(k,v+'px');
+    if(!l||!['sidebar','sidebarX','top','bottom','x','gridWidth'].every(k=>Number.isFinite(l[k])&&l[k]>=0&&l[k]<=100000))return;
+    for(const [k,v] of Object.entries({'--sidebar':l.sidebar,'--sidebar-x':l.sidebarX,'--grid-top':l.top,'--grid-left':l.x,'--grid-width':l.gridWidth,'--grid-height':Math.max(0,l.bottom-l.top),'--sidebar-height':l.bottom}))root.style.setProperty(k,v+'px');
     root.dataset.theme=e.data.dark===true?'dark':'light';
   });
   post({type:'raccoon-frame-ready'});

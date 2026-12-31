@@ -5,7 +5,7 @@
 <p align="center"><strong>Keep Google. Enhance your new tab.</strong></p>
 <p align="center">保留真正的 Google 首页，为新标签页增加不限数量的快捷方式与分类管理。</p>
 <p align="center">
-  <img src="docs/images/project-badges.png" alt="Version 1.1.1 · Chrome 104+ · Manifest V3 · Local-first" width="462">
+  <a href="https://github.com/raccoon1215/newtab-plus/releases/latest"><img src="https://img.shields.io/github/v/release/raccoon1215/newtab-plus?label=release" alt="Latest release"></a> · Chrome 104+ · Manifest V3 · Local-first
 </p>
 <p align="center">
   <a href="README.md"><strong>English</strong></a> ·
@@ -41,6 +41,8 @@ NewTab Plus is a lightweight Chrome extension for people who like Google's clean
 - **Light and dark themes** — adapt to the Google homepage.
 - **Offline fallback** — open the local management page using the toolbar button.
 
+- **AI homepage compatibility (v1.1.3)**: hide the detected native navigation rail on the enhanced homepage only, align shortcuts to the search box, and provide local management in compact windows.
+
 ## Quick Start
 
 1. On this repository page, select **Code → Download ZIP** (or clone using Git), then extract the files to a permanent directory.
@@ -75,7 +77,7 @@ No cookies permission, identity permission, telemetry, remote code, or external 
 - Google enhancement requires an internet connection and Google availability. It is not the browser's internal new-tab UI; the address bar shows a web URL.
 - Native web account menus and search vary by account, region, and Google updates.
 - A new Chrome profile or extension ID has its own storage; use JSON backup and restore.
-- Windows use of the Google-enhanced v1.1.0 build was confirmed by its original user. The rebranded build has automated regression coverage; broader browser compatibility has not yet been established.
+- Windows Chrome use of v1.1.3 was confirmed by its original user. Four automated regression suites passed; broader browser and account compatibility remains to be tested.
 
 ## Development
 
@@ -84,6 +86,7 @@ No build system or third-party JavaScript dependencies are required. Run the tes
 ```bash
 node tests/logic.test.cjs
 node tests/enhanced.test.cjs
+node tests/ai-layout.test.cjs
 node tests/upgrade.test.cjs
 ```
 

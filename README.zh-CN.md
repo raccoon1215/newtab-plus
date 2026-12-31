@@ -5,7 +5,7 @@
 <p align="center"><strong>保留真正的 Google，只增强新标签页。</strong></p>
 <p align="center">轻量、极简、可分类的 Chrome 新标签页增强扩展。</p>
 <p align="center">
-  <img src="docs/images/project-badges.png" alt="版本 1.1.1 · Chrome 104+ · Manifest V3 · 本地优先" width="462">
+  <a href="https://github.com/raccoon1215/newtab-plus/releases/latest"><img src="https://img.shields.io/github/v/release/raccoon1215/newtab-plus?label=release" alt="最新版本"></a> · Chrome 104+ · Manifest V3 · 本地优先
 </p>
 <p align="center">
   <a href="README.md">English</a> ·
@@ -41,6 +41,8 @@ NewTab Plus 面向喜欢 Google 首页简洁体验、但需要更多快捷方式
 - 本地保存、JSON 备份与恢复。
 - 工具栏图标进入离线备用管理界面。
 
+- **AI 首页兼容（v1.1.3）**：仅在增强新标签页隐藏检测到的原生侧栏，快捷方式与搜索框中心对齐；窄窗口仍可进入本地管理。
+
 ## 快速安装
 
 1. 点击仓库右上方 **Code → Download ZIP** 下载源码，解压到固定目录。
@@ -70,12 +72,13 @@ NewTab Plus 面向喜欢 Google 首页简洁体验、但需要更多快捷方式
 ```bash
 node tests/logic.test.cjs
 node tests/enhanced.test.cjs
+node tests/ai-layout.test.cjs
 node tests/upgrade.test.cjs
 ```
 
 GitHub Actions 会在提交及 Pull Request 时自动检查语法并运行测试。
 
-旧版 Google 增强模式已获原用户 Windows Chrome 实机试用反馈；新名称版通过逻辑回归，其他环境尚待实测。
+v1.1.3 已获原用户 Windows Chrome 实机试用确认，四组自动化回归测试通过；其他浏览器和账号环境尚待进一步验证。
 
 ## 参与贡献
 

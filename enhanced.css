@@ -1,9 +1,9 @@
 /* The real Google site is visible outside our clipped regions. */
 html,body.enhanced{background:transparent!important;overflow:hidden;height:100%;min-height:0}
-html{color-scheme:light;--grid-top:360px;--grid-left:190px;--grid-width:600px;--grid-height:230px;--sidebar-height:calc(100vh - 64px)}
+html{color-scheme:light;--sidebar-x:0px;--grid-top:360px;--grid-left:190px;--grid-width:600px;--grid-height:230px;--sidebar-height:calc(100vh - 64px)}
 html[data-theme="light"]{color-scheme:light;--bg:#fff;--text:#202124;--muted:#6b7280;--soft:#eaf0f8;--hover:#f2f4f7;--active:#e7effd;--blue:#1a73e8;--line:#e5e7eb;--shadow:0 2px 10px #20212420}
 html[data-theme="dark"]{color-scheme:dark;--bg:#202124;--text:#e8eaed;--muted:#bdc1c6;--soft:#303134;--hover:#3c4043;--active:#344b69;--blue:#8ab4f8;--line:#45474b;--shadow:0 2px 12px #0005}
-.enhanced .sidebar{height:var(--sidebar-height);bottom:auto;background:transparent;border-right:1px solid var(--line);padding-top:25px}
+.enhanced .sidebar{left:var(--sidebar-x);height:var(--sidebar-height);bottom:auto;background:transparent;border-right:1px solid var(--line);padding-top:25px}
 .enhanced .main{position:fixed;top:var(--grid-top);left:var(--grid-left);width:var(--grid-width);height:var(--grid-height);min-height:0;margin:0;padding:0;overflow:auto;scrollbar-width:thin}
 .enhanced .shortcuts{margin:0 auto;padding:4px 0 10px}
 .enhanced .shortcut-grid{gap:8px 5px}
